@@ -27,6 +27,7 @@ void ribi::ToolEncrangerMainDialog::SetEncryptedText(const std::string& s) noexc
 void ribi::ToolEncrangerMainDialog::SetKey(const int i) noexcept
 {
   m_encranger.reset(new Encranger(i));
+  m_key = i;
 }
 
 void ribi::ToolEncrangerMainDialog::SetPlainText(const std::string& s) noexcept

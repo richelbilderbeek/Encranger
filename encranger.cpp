@@ -17,18 +17,6 @@ ribi::Encranger::Encranger(const int key) noexcept
 
 }
 
-std::vector<int> ribi::Encranger::CreateTestKeys() noexcept
-{
-  std::vector<int> v;
-  int x=1;
-  for (int i=0; i!=16; ++i)
-  {
-    v.push_back(x);
-    x *= 2;
-  }
-  return v;
-}
-
 std::string ribi::Encranger::Encrypt(std::string s) const noexcept
 {
   typedef std::string::iterator StringIterator;

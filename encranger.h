@@ -24,8 +24,6 @@ struct Encranger
   ///The unsigned int is the size of 'm_characters'
   std::vector<int> CreateTable(const int key, const unsigned int sz) const noexcept;
 
-  static std::vector<int> CreateTestKeys() noexcept;
-
   static std::vector<char> CreateCharacters() noexcept;
 
   char Encrypt(const char c, const int d) const noexcept;
